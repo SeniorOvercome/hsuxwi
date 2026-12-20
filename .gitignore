@@ -1,0 +1,31 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/target
+**/*.rs.bk
+*.so
+*.aab
+*.apk
+.DS_Store
+.idea/
+.vscode/
+local.properties
+/.env
+
+# USB-IF specifications are internal-use only: recreate locally with references/usb-if/fetch.sh
+/references/usb-if/.cache/
+/references/usb-if/text/
+__pycache__/
+*.pyc
+
+# Generated output from the optional playback modules and Rust/Android examples.
+**/build/
+**/.cxx/
+**/.gradle/
+**/.kotlin/
+**/target/
+**/__pycache__/
+*.pyc
+*.aar
+*.a
+*.o
+*.class
+*.dex

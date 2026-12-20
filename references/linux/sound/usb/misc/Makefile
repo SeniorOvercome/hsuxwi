@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# SPDX-License-Identifier: GPL-2.0-only
+snd-ua101-y := ua101.o
+obj-$(CONFIG_SND_USB_UA101) += snd-ua101.o

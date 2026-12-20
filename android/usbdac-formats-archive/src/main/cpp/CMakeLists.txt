@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+cmake_minimum_required(VERSION 3.22)
+project(usbdac_archive_jni C)
+set(CMAKE_C_STANDARD 11)
+set(USBDAC_WAVPACK_HOST_TOOLS OFF CACHE BOOL "" FORCE)
+get_filename_component(USBDAC_ROOT "${CMAKE_CURRENT_LIST_DIR}/../../../../.." ABSOLUTE)
+add_subdirectory("${USBDAC_ROOT}/native/wavpack" "${CMAKE_CURRENT_BINARY_DIR}/wavpack-build")
+add_library(usbdac_archive SHARED wavpack_jni.c)
+target_link_libraries(usbdac_archive PRIVATE wavpack_host log)
+target_link_options(usbdac_archive PRIVATE "-Wl,-z,max-page-size=16384")
